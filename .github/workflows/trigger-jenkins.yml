@@ -10,4 +10,4 @@ jobs:
     steps:
       - name: Trigger Jenkins build
         run: |
-          curl -X POST http://ip10-0-22-6-d33s7i1ntdlhbpdsdbmg-8080.direct.lab-boris.fr/job/iac-pipeline/build --user "admin" 
+          curl -X POST http://ip10-0-22-6-d33s7i1ntdlhbpdsdbmg-8080.direct.lab-boris.fr/job/iac-pipeline/build --user "admin:115c698b30aa56759249aa511953dc3f52" 
